@@ -1,0 +1,192 @@
+/* Contact Section */
+.contact {
+  height: 670px;
+  display: flex;
+}
+
+/* Left Side - Image */
+.contact__left {
+  flex: 0 0 50%; /* Exactly 50% width */ 
+  position: relative;
+  overflow: hidden;
+}
+
+.contact__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scaleX(-1); /* Flip image horizontally */
+}
+
+/* Right Side - Content */
+.contact__right {
+  flex: 0 0 50%; /* Exactly 50% width */  
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* Remove padding from container */
+  box-sizing: border-box;
+}
+
+.contact__content {
+  max-width: 450px;
+  width: 100%;
+  padding: 125px 60px; /* Move padding to content instead */
+  box-sizing: border-box;
+}
+
+.contact__title {
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  color: #014B64; /* Astronaut Blue */
+  margin: 0;
+  line-height: 1.2;
+}
+
+.contact__title span {
+  color: #00A6B9; /* Pacific Blue Accent */
+}
+
+.contact__description {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 300;
+  font-size: 20px;
+  color: #004B64; /* Sherpa Blue */
+  line-height: 1.5;
+  margin: 25px 0 0 0;
+}
+
+/* Buttons */
+.contact__buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 56px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-family: 'Lexend', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+}
+
+.contact-btn-primary {
+  background-color: #00A6B9;
+  color: #FFFFFF;
+  border-color: #00A6B9;
+}
+
+.contact-btn-primary:hover {
+  background-color: #008C99;
+  border-color: #008C99;
+  transform: translateY(-2px);
+}
+
+.contact-btn-outline {
+  background-color: transparent;
+  color: #014B64; /* Astronaut Blue */
+  border-color: #014B64;
+}
+
+.contact-btn-outline:hover {
+  background-color: #014B64;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .contact {
+    height: auto;
+    flex-direction: column;
+  }
+  
+  .contact__left {
+    height: 400px;
+    flex: none;
+    width: 100%;
+  }
+  
+  .contact__right {
+    padding: 80px 40px;
+    flex: none;
+    width: 100%;
+  }
+  
+  .contact__content {
+    max-width: 100%;
+    text-align: center;
+    padding: 80px 40px;
+  }
+  
+  .contact__buttons {
+    justify-content: center;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .contact__content {
+    padding: 60px 30px;
+  }
+  
+  .contact__title {
+    font-size: 36px;
+  }
+  
+  .contact__description {
+    font-size: 18px;
+  }
+  
+  .contact__buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .contact-btn {
+    width: 220px;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .contact__left {
+    height: 300px;
+  }
+  
+  .contact__right {
+    padding: 50px 20px;
+  }
+  
+  .contact__title {
+    font-size: 32px;
+  }
+  
+  .contact__description {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  
+  .contact__buttons {
+    margin-top: 30px;
+    gap: 12px;
+  }
+  
+  .contact-btn {
+    width: 200px;
+    height: 50px;
+    font-size: 13px;
+  }
+}

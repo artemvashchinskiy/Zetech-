@@ -1,0 +1,40 @@
+body {
+  font-family: Inter, sans-serif;
+  margin: 0;
+  color: #1e1e1e;
+}
+
+.container {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 0;
+}
+
+.hero__content {
+  max-width: 600px;
+}
+
+.hero__buttons a {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-right: 12px;
+  background: #E2FF2D;
+  border-radius: 6px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero__buttons a.btn-secondary {
+  background: transparent;
+  border: 2px solid #E2FF2D;
+}

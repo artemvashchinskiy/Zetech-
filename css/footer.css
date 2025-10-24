@@ -1,0 +1,300 @@
+/* Footer Section */
+.footer {
+  background-color: #00404D;
+  color: #F2F4F5;
+  padding: 60px 0 0 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+/* Footer Grid */
+.footer__grid {
+  display: grid;
+  grid-template-columns: 270px 190px 1fr;
+  gap: 60px;
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.footer__divider--cross {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  border: none;
+  border-top: 1px solid #F2F4F5;
+  opacity: 0.3;
+  margin: 0;
+}
+
+/* Footer Columns */
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Logo Section */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  width: 130px;
+  gap: 2px;
+}
+
+.logo-main {
+  width: 130px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.logo-sub {
+  width: 60px;
+  height: 8px;
+  object-fit: contain;
+  align-self: flex-end;
+}
+
+/* Contact Info */
+.footer__contact-info {
+  margin-top: 40px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.contact-item img {
+  width: 18px;
+  height: 18px;
+}
+
+.contact-support {
+  margin-top: 30px;
+  align-items: flex-start;
+}
+
+.contact-support p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Dropdown */
+.dropdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100px;
+  height: 50px;
+  border: 1px solid rgba(242, 244, 245, 0.3);
+  border-radius: 4px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.dropdown img:first-of-type {
+  width: 14px;
+  height: 14px;
+}
+
+.dropdown img:last-of-type {
+  width: 9px;
+  height: 4px;
+  margin-left: auto;
+}
+
+/* Navigation */
+.footer-nav {
+  margin-top: 75px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-nav p { 
+  cursor: pointer; 
+}
+
+/* Social Icons */
+.socials {
+  display: flex;
+  gap: 30px;
+  height: 40px;
+  align-items: center;
+}
+
+.socials img {
+  width: 20px;
+  height: 20px;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.socials img:hover {
+  opacity: 0.7;
+}
+
+/* Description */
+.footer-description {
+  margin-top: 40px;
+}
+
+.footer-description p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #F2F4F5;
+}
+
+/* Payment Cards */
+.payment-cards img {
+  margin-left: -17px;
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Bottom Section */
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+  border-top: 1px solid rgba(242, 244, 245, 0.3);
+}
+
+.copyright-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.divider {
+  width: 1px;
+  height: 12px;
+  background-color: rgba(242, 244, 245, 0.5);
+}
+
+.powered-by {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.powered-by img {
+  width: 60px;
+  height: auto;
+}
+
+/* Typography */
+.lexend-light {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  color: #F2F4F5;
+  margin: 0;
+}
+
+.lexend-regular {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #F2F4F5;
+  margin: 0;
+}
+
+.copyright-links .lexend-light,
+.copyright-links .lexend-regular,
+.powered-by .lexend-light {
+  font-size: 12px;
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  
+  .footer__col--info {
+    grid-column: 1 / -1;
+  }
+  
+  .footer-container {
+    margin: 0 50px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0 0 0;
+  }
+  
+  .footer-container {
+    margin: 0 20px;
+    padding: 0;
+  }
+  
+  .footer__grid {
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;
+  }
+  
+  .footer__contact-info {
+    margin-top: 20px;
+  }
+  
+  .socials {
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .footer__bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .copyright-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .divider {
+    display: none;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .footer-nav {
+    margin-top: 25px; 
+  }
+  
+  .socials {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .footer-description p {
+    font-size: 13px;
+  }
+
+  .payment-cards {
+    display: none;
+  }
+}

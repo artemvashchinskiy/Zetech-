@@ -1,0 +1,206 @@
+.navbar { 
+  top: 0;
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  z-index: 1000;
+}
+
+.navbar__inner {
+    height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.navbar__menu {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  font-family: 'Lexend', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #003366; /* Astronaut Blue */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #045eb8;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Burger for mobile */
+/* Burger Icon */
+.navbar__burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 28px;
+  height: 24px;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.navbar__burger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #003366;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Burger animation when open */
+.navbar__burger.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.navbar__burger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__burger.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* Mobile menu hidden by default */
+.navbar__mobile {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 1050px) {
+  .nav-links,
+  .navbar__actions {
+    display: none;
+  }
+
+  .navbar__burger {
+    display: flex;
+  }
+
+/* --- Base hidden state --- */
+.navbar__mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  z-index: 9999;
+}
+
+/* Overlay (dark background) */
+.navbar__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.84);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+/* Drawer panel (menu) */
+.navbar__drawer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 80%;
+  max-width: 340px;
+  background: #fff;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+  transform: translateX(-100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  padding: 40px 30px;
+}
+
+/* Drawer open state */
+.navbar__mobile.active {
+  display: block;
+}
+
+.navbar__mobile.active .navbar__overlay {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.navbar__mobile.active .navbar__drawer {
+  transform: translateX(0);
+}
+
+/* Drawer elements */
+.navbar__close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+  align-self: flex-end;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.nav-links-column {
+  list-style: none;
+  padding: 0;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.nav-links-column a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #003366;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links-column a:hover {
+  color: #045eb8;
+}
+
+.navbar__mobile-actions {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+}
